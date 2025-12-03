@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyAsBmq1_4nQXWw6kUEjtF9YmJn9WxOvyKQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>177163181934</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>UCLA.HourGlass-vALPHA</string>
+	<key>PROJECT_ID</key>
+	<string>hourglass-88c33</string>
+	<key>STORAGE_BUCKET</key>
+	<string>hourglass-88c33.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:177163181934:ios:566a52eecb2d5bd2e1eb7f</string>
+</dict>
+</plist>
